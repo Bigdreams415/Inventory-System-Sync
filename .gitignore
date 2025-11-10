@@ -1,0 +1,20 @@
+.env
+.env.local
+.env.*.local
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Misc
+.DS_Store
+.pnp
+.pnp.js 
+dist/
+node_modules/
+.vscode/
+.idea/
+*.sublime-workspace
+
+# add node_modules
+*.sublime-project
+node_modules/
